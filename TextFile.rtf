@@ -1,0 +1,39 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2821
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 \'95  Responsive homepage (mobile + desktop) with:\
+\uc0\u9702   Hero section\
+\uc0\u9702   Coach intro + stats\
+\uc0\u9702   Benefits section\
+\uc0\u9702   Testimonials\
+\uc0\u9702   Programs/packages with buy flow\
+\uc0\u9702   Contact CTA\
+\'95  Shared header/footer and consistent styling across screen sizes.\
+\'95  Contact Us page at /contact with category-based form (Query, Feedback, Complaint).\
+\'95  Contact form backend (/api/contact) that sends submissions to rstrittik93@gmail.com and auto-acknowledges the sender.\
+\'95  Razorpay checkout integration:\
+\uc0\u9702   /api/payment/create-order to create Razorpay orders\
+\uc0\u9702   Client checkout popup for each program\
+\uc0\u9702   /api/payment/verify for signature verification\
+\'95  Post-payment email flow:\
+\uc0\u9702   Confirmation email to buyer\
+\uc0\u9702   Admin copy to business email (BUSINESS_EMAIL, defaulting to rstrittik93@gmail.com)\
+\'95  Setup docs and env template:\
+\uc0\u9702   .env.example\
+\uc0\u9702   Updated README.md with full setup + flow details\
+\
+Validation\
+\'95  npm run lint passed\
+\'95  npm run build passed\
+\
+Important setup needed from your side\
+Before running live flows, fill .env.local (from .env.example) with:\
+\'95  RAZORPAY_KEY_ID\
+\'95  RAZORPAY_KEY_SECRET\
+\'95  SMTP_USER\
+\'95  SMTP_PASS (Gmail App Password)\
+\'95  Optional: BUSINESS_EMAIL, EMAIL_FROM}
